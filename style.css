@@ -1,0 +1,46 @@
+  /* Full card container */
+        .card {
+            width: 380px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #d3d3d3;
+            border: 15px solid transparent;
+            border-image: repeating-linear-gradient(
+                45deg,
+                orange 0 10px,
+                red 10px 20px
+            ) 10;
+            border-radius: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Product Image */
+        .product-img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        /* Title */
+        .title {
+            text-align: center;
+            font-size: 28px;
+            margin: 15px 0;
+            font-weight: 700;
+        }
+
+        /* Scrollable description box */
+        .description {
+            height: 120px;
+            overflow-y: scroll;
+            padding-right: 10px;
+            font-size: 16px;
+            line-height: 1.4;
+        }
+
+        /* Price text */
+        .price {
+            margin-top: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
